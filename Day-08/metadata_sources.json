@@ -1,0 +1,65 @@
+
+{
+  "sources": [
+    {
+      "source_name": "orders",
+      "input_file": "data/raw/orders.csv",
+      "output_file": "data/processed/orders.csv",
+      "rename_columns": {
+        "order_amount": "amount"
+      },
+      "sample_records": [
+        {
+          "order_id": "ORD-001",
+          "customer_id": "101",
+          "order_amount": "500"
+        },
+        {
+          "order_id": "ORD-002",
+          "customer_id": "102",
+          "order_amount": "700"
+        }
+      ]
+    },
+    {
+      "source_name": "customers",
+      "input_file": "data/raw/customers.csv",
+      "output_file": "data/processed/customers.csv",
+      "rename_columns": {},
+      "sample_records": [
+        {
+          "customer_id": "101",
+          "customer_name": "Pallavi",
+          "city": "Hyderabad"
+        },
+        {
+          "customer_id": "102",
+          "customer_name": "Riya",
+          "city": "Warangal"
+        }
+      ]
+    },
+    {
+      "source_name": "payments",
+      "input_file": "data/raw/payments.csv",
+      "output_file": "data/processed/payments.csv",
+      "rename_columns": {
+        "payment_amount": "amount"
+      },
+      "sample_records": [
+        {
+          "payment_id": "PAY-001",
+          "order_id": "ORD-001",
+          "payment_amount": "500",
+          "payment_status": "SUCCESS"
+        },
+        {
+          "payment_id": "PAY-002",
+          "order_id": "ORD-002",
+          "payment_amount": "700",
+          "payment_status": "SUCCESS"
+        }
+      ]
+    }
+  ]
+}
