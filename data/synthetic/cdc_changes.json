@@ -1,0 +1,39 @@
+[
+  {
+    "sequence_id": 1,
+    "entity": "billing",
+    "operation": "INSERT",
+    "record_id": "B006001",
+    "data": {
+      "bill_id": "B006001",
+      "visit_id": "V000001",
+      "patient_id": "P000001",
+      "clinic_id": "CLINIC001",
+      "bill_date": "2026-12-01",
+      "gross_amount": 5000,
+      "discount": 200
+    }
+  },
+  {
+    "sequence_id": 2,
+    "entity": "billing",
+    "operation": "UPDATE",
+    "record_id": "B006001",
+    "data": {
+      "bill_id": "B006001",
+      "visit_id": "V000001",
+      "patient_id": "P000001",
+      "clinic_id": "CLINIC001",
+      "bill_date": "2026-12-01",
+      "gross_amount": 5500,
+      "discount": 200
+    }
+  },
+  {
+    "sequence_id": 3,
+    "entity": "billing",
+    "operation": "DELETE",
+    "record_id": "B006001",
+    "data": {}
+  }
+]

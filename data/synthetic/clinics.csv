@@ -1,0 +1,11 @@
+clinic_id,clinic_name,city,region
+CLINIC001,CareBridge Clinic 1,Bengaluru,South
+CLINIC002,CareBridge Clinic 2,Mysuru,South
+CLINIC003,CareBridge Clinic 3,Chennai,South
+CLINIC004,CareBridge Clinic 4,Hyderabad,South
+CLINIC005,CareBridge Clinic 5,Pune,West
+CLINIC006,CareBridge Clinic 6,Mumbai,West
+CLINIC007,CareBridge Clinic 7,Delhi,North
+CLINIC008,CareBridge Clinic 8,Jaipur,North
+CLINIC009,CareBridge Clinic 9,Kolkata,East
+CLINIC010,CareBridge Clinic 10,Bhubaneswar,East

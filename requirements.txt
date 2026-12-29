@@ -1,0 +1,8 @@
+﻿
+# CareBridge - Overall Project Python Dependencies
+
+# Distributed data processing
+pyspark==4.2.0
+
+# Delta Lake support
+delta-spark==4.5.0
